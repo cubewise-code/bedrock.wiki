@@ -8,7 +8,7 @@
 **Note:**     
  Valid dimension name (`pDim`) is mandatory otherwise the process will abort. Control dimensions are excluded.  
  The hierarchy (`pHier`) will default to `pDim` if not specified, otherwise it must be valid else the process will abort.  
- **ALL** consoldidated items in hierarchy will be deleted if consolidated item (`pEle`) is NOT specified, otherwise it needs to contain valid c-level item(s) else it will abort.  
+ **ALL** consoldidated items in hierarchy will be deleted if consolidated item (`pEle`) is specified as "\*", otherwise it needs to contain valid c-level item(s).  
      
 **:warning:Caution:** Target hierarchy (`pHier`) cannot be `Leaves`.  
 ## Process Parameters

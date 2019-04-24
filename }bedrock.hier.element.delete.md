@@ -1,11 +1,8 @@
 ## Description
    
  This process will delete specified or all elements from a dimension Hierarchy. Elements might be  specified as a delimited list of elements. Each member in the list might be specified exactly or  by a wildcard pattern. Wildcards `*` and `?` are accepted.  
-     
-**Note:**     
- Valid dimension name (`pDim`) otherwise the process will abort.  
-     
-**:warning:Caution:** When `pEle` is empty, __all__ elements in `pHier` will be deleted!  
+         
+**:warning:Caution:** When `pEle` is set to "\*", __all__ elements in `pHier` will be deleted!  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
