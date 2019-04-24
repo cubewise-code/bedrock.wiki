@@ -19,8 +19,7 @@
   |`pDim`|String||Required: dimension name|
   |`pHier`|String||Optional: hierarchy name (if blank then same named hierarchy as dimension is assumed)|
   |`pEle`|String||Optional: filter on elements (element list separated by delimiter, accepts wildcards (if * then all the consolidation elements get deleted))|
-  |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
-  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
+  |`pDelim`|String|`&`|Optional: delimiter character for element list (default to '&' if blank)|
   ## Full Process Dependencies
 [}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
 [}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  
