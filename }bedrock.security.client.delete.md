@@ -17,4 +17,8 @@
   |`pClient`|String||Required: Clients (Separated by delimiter (e.g. Client1&Client2), Accepts Wild card (e.g. *Client,*Client*, Client*))|
   |`pDelim`|String|`&`|Optional: Delimiter|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.client.delete`](}bedrock.security.client.delete)|Y|N|
+  

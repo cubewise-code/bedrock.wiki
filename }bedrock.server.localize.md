@@ -11,4 +11,8 @@
   |`pDim`|String||Required: Dimension (Delimited list & wildcards (*) acceptable)|
   |`pDelim`|String|`&`|Required: delimiter character for dimension list. (Defaults to & if blank)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.server.localize`](}bedrock.server.localize)|Y|N|
+  

@@ -18,4 +18,9 @@
   |`pBedrockDays`|Numeric|`7`|Required: The number of days to retain Bedrock Debug Files|
   |`pCSVDays`|Numeric|`7`|Required: The number of days to retain CSV files|
   ## Full Process Dependencies
-[}bedrock.server.savedataall](}bedrock.server.savedataall)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.server.logfile.delete`](}bedrock.server.logfile.delete)|Y|N|
+  |[`}bedrock.server.savedataall`](}bedrock.server.savedataall)|Y|N|
+  

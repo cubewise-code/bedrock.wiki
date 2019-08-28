@@ -18,4 +18,8 @@
   |`pDelim`|String|`&`|Optional: delimiter character for attribute list. (Defaults to & if blank)|
   |`pCtrlObj`|Numeric|`0`|Required: Include control dimensions (1 = include, 0 = not include)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.dim.attr.delete`](}bedrock.dim.attr.delete)|Y|N|
+  

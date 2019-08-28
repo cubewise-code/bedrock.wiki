@@ -16,4 +16,8 @@
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
   |`pSrcDir`|String||Optional: Data Directory (Leave Blank to use TM1 Settings)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.server.dir.listcontents`](}bedrock.server.dir.listcontents)|Y|N|
+  

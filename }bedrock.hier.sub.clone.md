@@ -20,4 +20,8 @@
   |`pTgtSub`|String||Required: Target Subset|
   |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.sub.clone`](}bedrock.hier.sub.clone)|Y|N|
+  

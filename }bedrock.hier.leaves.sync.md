@@ -16,4 +16,8 @@
   |`pHier`|String||Optional: Hierarchy, accepts wildcards (all hierarchies except default and Leaves deleted if = *)|
   |`pDelim`|String|`&`|Optional: Delimiter character|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.leaves.sync`](}bedrock.hier.leaves.sync)|Y|N|
+  

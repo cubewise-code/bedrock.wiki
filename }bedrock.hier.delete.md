@@ -16,6 +16,10 @@
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
   |`pDim`|String||Required: Dimension, accepts wildcards (if = *, then all the dimensions)|
   |`pHier`|String||Optional: Hierarchy, accepts wildcards (all hierarchies except default and Leaves deleted if = *)|
-  |`pDelim`|String|`&`|Optional: delimiter character for element list. Defaults to & if blank|
+  |`pDelim`|String|`&`|Optional: delimiter character for element list. (default value if blank = '&')|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.delete`](}bedrock.hier.delete)|Y|N|
+  

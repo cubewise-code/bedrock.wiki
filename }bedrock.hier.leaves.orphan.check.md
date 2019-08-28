@@ -20,4 +20,8 @@
   |`pTgtSubNoParents`|String|`Bedrock - No Parents`|Optional: Name of target subset to store elements that have no parent in any of matching hierarchies|
   |`pDelim`|String|`&`|Optional: Delimiter character|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.leaves.orphan.check`](}bedrock.hier.leaves.orphan.check)|Y|N|
+  

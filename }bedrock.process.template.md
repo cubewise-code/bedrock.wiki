@@ -11,11 +11,15 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`1`|Write status messages to tm1server.log file?|
-  |`pTemp`|Numeric|`1`|Use temporary objects|
+  |`pLogOutput`|Numeric|`0`|Write status messages to tm1server.log file?|
+  |`pTemp`|Numeric|`1`|Use temporary objects for views & subsets?|
   ## Full Process Dependencies
-[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
+  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
+  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
+  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
+  

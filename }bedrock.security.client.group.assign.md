@@ -27,4 +27,8 @@
   |`pAddOrRemove`|String|`Add`|Required: Add or Remove|
   |`pSecurityRefresh`|String|`Yes`|Required: Refresh Security?|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.client.group.assign`](}bedrock.security.client.group.assign)|Y|N|
+  

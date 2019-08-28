@@ -17,20 +17,25 @@
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
   |`pCube`|String||Required: Cube name|
   |`pDim`|String||Required: Dimension to be added|
+  |`pDimIndex`|Numeric|`1`|Required: Dimension number of the new dimension in the cube|
   |`pIncludeData`|Numeric|`0`|If 1 then data is kept (copied through clone cube)|
   |`pEle`|String||Required if IncludeData flag =1: Element of new dimension where to store data|
-  |`pDimIndex`|Numeric|`1`|Required: Dimension number of the new dimension in the cube|
   |`pIncludeRules`|Numeric|`2`|Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
   |`pCtrlObj`|Numeric|`0`|Allow overwrite control cubes|
   |`pTemp`|Numeric|`1`|Delete the clone cube (1 = delete, 0 = not delete)|
   ## Full Process Dependencies
-[}bedrock.cube.clone](}bedrock.cube.clone)  
-[}bedrock.cube.create](}bedrock.cube.create)  
-[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
-[}bedrock.cube.data.copy.intercube](}bedrock.cube.data.copy.intercube)  
-[}bedrock.cube.delete](}bedrock.cube.delete)  
-[}bedrock.cube.rule.manage](}bedrock.cube.rule.manage)  
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.dimension.add`](}bedrock.cube.dimension.add)|Y|N|
+  |[`}bedrock.cube.rule.manage`](}bedrock.cube.rule.manage)|Y|N|
+  |[`}bedrock.cube.clone`](}bedrock.cube.clone)|Y|N|
+  |[`}bedrock.cube.create`](}bedrock.cube.create)|Y|N|
+  |[`}bedrock.cube.data.copy.intercube`](}bedrock.cube.data.copy.intercube)|Y|Y|
+  |[`}bedrock.cube.delete`](}bedrock.cube.delete)|Y|N|
+  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
+  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
+  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
+  

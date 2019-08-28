@@ -18,4 +18,8 @@
   |`pDelim`|String|`&`|Optional: Delimiter|
   |`pCtrlObj`|Numeric|`0`|Optional: to Delete control cube 1= Delete control objects, 0 = Not to delete control objects, Default value 0|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.delete`](}bedrock.cube.delete)|Y|N|
+  

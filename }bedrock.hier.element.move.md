@@ -19,4 +19,8 @@
   |`pMode`|String|`Add`|Required: Add or Remove Element from Hierarchy|
   |`pWeight`|Numeric|`1`|Optional: Element Weight (for Add only)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.element.move`](}bedrock.hier.element.move)|Y|N|
+  

@@ -19,4 +19,8 @@
   |`pGroup`|String||Required: Groups (Separated by Delimiter, Accepts Wild card)|
   |`pDelim`|String|`&`|Optional: Delimiter character (Defaults to & if left blank)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.group.delete`](}bedrock.security.group.delete)|Y|N|
+  

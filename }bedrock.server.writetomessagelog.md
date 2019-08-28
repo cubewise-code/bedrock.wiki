@@ -9,4 +9,8 @@
   |`pLevel`|String||Required: Severity of the message - INFO, DEBUG or ERROR|
   |`pMessage`|String||Required: Message to display in TM1 server Message Log|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.server.writetomessagelog`](}bedrock.server.writetomessagelog)|Y|N|
+  

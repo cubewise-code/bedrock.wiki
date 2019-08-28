@@ -29,7 +29,11 @@
   |`pTgtFile`|String||Optional: Target File Name (defaults to Dimension Hierarchy_Export.csv if blank)|
   |`pTitleRecord`|Numeric|`1`|Required: Boolean 1 = Yes - Include header row|
   |`pDelim`|String|`,`|Optional: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Default=double quote)|
+  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Accepts empty quote, exactly 3 digits = ASCII code)|
   |`pLegacy`|Numeric|`0`|Required: Boolean 1 = Legacy format|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.export`](}bedrock.hier.export)|Y|N|
+  

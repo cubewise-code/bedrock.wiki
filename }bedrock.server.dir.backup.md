@@ -16,4 +16,9 @@
   |`pSrcDir`|String|`.`|Required: Source Directory to Backup|
   |`pTgtDir`|String||Required: Destination Directory for Backup|
   ## Full Process Dependencies
-[}Bedrock.Server.SaveDataAll](}Bedrock.Server.SaveDataAll)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.server.dir.backup`](}bedrock.server.dir.backup)|Y|N|
+  |[`}bedrock.server.savedataall`](}bedrock.server.savedataall)|Y|N|
+  

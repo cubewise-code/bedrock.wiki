@@ -15,4 +15,8 @@
   |`pHier`|String||Optional: Hierarchy name (default if blank = same named hierarchy)|
   |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.sub.create.orphans`](}bedrock.hier.sub.create.orphans)|Y|N|
+  

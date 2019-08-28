@@ -20,4 +20,8 @@
   |`pSubPublish`|Numeric|`1`|Optional: Publish Private Subsets? (Boolean 1=Yes)|
   |`pOverwrite`|Numeric|`0`|Optional: Overwrite Existing Named View? (Boolean 1=Yes)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.view.publish`](}bedrock.cube.view.publish)|Y|N|
+  

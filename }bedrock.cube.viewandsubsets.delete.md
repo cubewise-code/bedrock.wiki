@@ -23,4 +23,9 @@
   |`pSub`|String||Optional: Subset Name (will default to pView if left blank)|
   |`pMode`|Numeric|`1`|Required: Delete temporary view and Subset (0 = Delete View and Subsets indirectly 1 = Delete View and Subsets directly 2 = Delete View only )|
   ## Full Process Dependencies
-[}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.viewandsubsets.delete`](}bedrock.cube.viewandsubsets.delete)|Y|N|
+  |[`}bedrock.hier.sub.delete`](}bedrock.hier.sub.delete)|Y|N|
+  

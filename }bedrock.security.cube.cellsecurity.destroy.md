@@ -17,4 +17,8 @@
   |`pCube`|String||Required: List of Cubes (Separated by Delimiter, Accepts Wild card)|
   |`pDelim`|String|`&`|Optional: Delimiter (Defaults to & if left blank.)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.cube.cellsecurity.destroy`](}bedrock.security.cube.cellsecurity.destroy)|Y|N|
+  

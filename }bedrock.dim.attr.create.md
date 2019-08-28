@@ -20,4 +20,8 @@
   |`pAttrType`|String||Optional: attribute type (e.g. A, S or N. If blank then assumed to be type=string)|
   |`pDelim`|String|`&`|Optional: delimiter character for attribute list. (Defaults to & if blank)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.dim.attr.create`](}bedrock.dim.attr.create)|Y|N|
+  

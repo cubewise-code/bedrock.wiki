@@ -17,4 +17,8 @@
   |`pDim`|String||Required: Target Dimension|
   |`pHier`|String||Optional: Target Hierarchy (uses default hierarchy if left blank)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.emptyconsols.delete`](}bedrock.hier.emptyconsols.delete)|Y|N|
+  

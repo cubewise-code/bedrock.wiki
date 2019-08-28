@@ -18,4 +18,8 @@
   |`pPassword`|String||Required: New Password|
   |`pDelim`|String|`&`|Optional: Delimiter character|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.client.password.reset`](}bedrock.security.client.password.reset)|Y|N|
+  

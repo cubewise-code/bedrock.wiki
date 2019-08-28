@@ -16,4 +16,8 @@
   |`pDim`|String||Required: Dimension name|
   |`pAlias`|String||Required: Alias|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.dim.attr.swapalias`](}bedrock.dim.attr.swapalias)|Y|N|
+  

@@ -20,4 +20,8 @@
   |`pPassword`|String||Optional: Initial Password|
   |`pDelim`|String|`&`|Optional: Delimiter (Blank = &)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.client.create`](}bedrock.security.client.create)|Y|N|
+  

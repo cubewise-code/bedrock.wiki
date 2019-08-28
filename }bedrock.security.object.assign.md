@@ -28,4 +28,8 @@
   |`pSecurityRefresh`|String|`No`|Refresh Security? (Default = No)|
   |`pDelim`|String|`&`|Optional: Delimiter|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.object.assign`](}bedrock.security.object.assign)|Y|N|
+  

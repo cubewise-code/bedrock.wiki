@@ -27,7 +27,13 @@
   |`pSrcDir`|String||Optional: Source Directory Path (defaults to Error File Directory)|
   |`pSrcFile`|String||Optional: Source File Name (defaults to 'Dimension Hierarchy _Export.csv' if blank)|
   |`pDelim`|String|`,`|Optional: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Default=double quote)|
+  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Accepts empty quote, exactly 3 digits = ASCII code)|
   |`pLegacy`|Numeric|`0`|Required: Boolean 1 = Legacy format|
   ## Full Process Dependencies
-[}bedrock.hier.create](}bedrock.hier.create)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.import`](}bedrock.hier.import)|Y|N|
+  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
+  |[`}bedrock.hier.create`](}bedrock.hier.create)|Y|N|
+  

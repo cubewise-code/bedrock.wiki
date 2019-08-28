@@ -18,7 +18,12 @@
   |`pHier`|String|`*`|Required: Hierarchies to be included (will use default is left blank), accepts wildcards (if = *, then all hierarchies)|
   |`pAttr`|Numeric|`0`|Required: Include Attributes? (Boolean 1=True)|
   |`pUnwind`|Numeric|`0`|Required: 0 = Delete all Elements, 1 = Unwind Existing Elements, 2 = Do not change Existing Elements|
-  |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
+  |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used) (default value if blank = '&')|
   ## Full Process Dependencies
-[}bedrock.hier.clone](}bedrock.hier.clone)  
-[}bedrock.hier.unwind](}bedrock.hier.unwind)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.dim.clone`](}bedrock.dim.clone)|Y|N|
+  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
+  |[`}bedrock.hier.clone`](}bedrock.hier.clone)|Y|N|
+  

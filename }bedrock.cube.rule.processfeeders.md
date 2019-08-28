@@ -16,4 +16,8 @@
   |`pCube`|String||Required: Process feeders for this cube (Separated by Delimiter, Accepts Wild card)|
   |`pDelim`|String|`&`|Optional: Delimiter|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.rule.processfeeders`](}bedrock.cube.rule.processfeeders)|Y|N|
+  

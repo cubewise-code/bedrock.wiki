@@ -13,4 +13,8 @@
   |`pAlias`|String||Optional: Set Alias for Subset|
   |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.sub.create.toplevelhierarchy`](}bedrock.hier.sub.create.toplevelhierarchy)|Y|N|
+  

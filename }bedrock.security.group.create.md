@@ -18,4 +18,8 @@
   |`pGroup`|String||Required: Groups separated by delimiter|
   |`pDelim`|String|`&`|Optional: Delimiter character (Defaults to & if left blank)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.security.group.create`](}bedrock.security.group.create)|Y|N|
+  

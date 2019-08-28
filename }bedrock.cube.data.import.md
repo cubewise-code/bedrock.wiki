@@ -27,8 +27,13 @@
   |`pTgtEle`|String||Optional: Target Element (Only required if Dimension is used.)|
   |`pTitleRows`|Numeric|`1`|Required: Number of Title Rows to Skip|
   |`pDelim`|String|`,`|Required: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`"`|Required: Quote (Default=double quote)|
+  |`pQuote`|String|`"`|Required: Quote (Accepts empty quote, exactly 3 digits = ASCII code)|
   |`pCumulate`|Numeric|`0`|Required: Accumulate Amounts (0 = Overwrite values, 1 = Accumulate values)|
   |`pCubeLogging`|Numeric|`0`|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
+  |`pSandbox`|String||OPTIONAL: To use sandbox not base data enter the sandbox name (invalid name will result in process error)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.data.import`](}bedrock.cube.data.import)|Y|N|
+  

@@ -20,4 +20,8 @@
   |`pMDXExpr`|String||Required: Valid MDX Expression|
   |`pTemp`|Numeric|`1`|Optional: Make View Temporary (1=Temporary)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.view.create.bymdx`](}bedrock.cube.view.create.bymdx)|Y|N|
+  

@@ -21,10 +21,10 @@
   |`pView`|String||Optional: Temporary view name|
   |`pFilter`|String||Optional: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations (Blank=whole cube)|
   |`pFilterParallel`|String||Optional: Parallelization Filter: Month:Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
-  |`pParallelThreads`|Numeric|`1`|Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
-  |`pDimDelim`|String|`&`|Optional: Delimiter between dimensions|
-  |`pEleStartDelim`|String|`¦`|Optional: Delimiter for start of element list|
-  |`pEleDelim`|String|`+`|Optional: Delimiter between elements|
+  |`pParallelThreads`|Numeric|`0`|Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
+  |`pDimDelim`|String|`&`|Optional: Delimiter between dimensions  (default value if blank = '&')|
+  |`pEleStartDelim`|String|`¦`|Optional: Delimiter for start of element list  (default value if blank = '¦')|
+  |`pEleDelim`|String|`+`|Optional: Delimiter between elements  (default value if blank = '+')|
   |`pSuppressZero`|Numeric|`1`|Optional: Suppress Zero Values (1=Suppress)|
   |`pSuppressConsol`|Numeric|`1`|Optional: Suppress Consolidated Values? (1=Suppress)|
   |`pSuppressRules`|Numeric|`1`|Optional: Suppress Rule Values? (1=Suppress)|
@@ -34,10 +34,16 @@
   |`pFilePath`|String||Optional: Export Directory (will default to error file path)|
   |`pFileName`|String||Optional: Export Filename (If Left Blank Defaults to cube_export.csv)|
   |`pDelim`|String|`,`|Optional: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Default=double quote)|
+  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Accepts empty quote, exactly 3 digits = ASCII code)|
   |`pTitleRecord`|Numeric|`1`|Optional: Include Title Record in Export File? (Boolean 0=false, 1=true, Default=1)|
+  |`pSandbox`|String||OPTIONAL: To use sandbox not base data enter the sandbox name (invalid name will result in process error)|
   ## Full Process Dependencies
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|Y|Y|
+  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
+  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
+  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
+  

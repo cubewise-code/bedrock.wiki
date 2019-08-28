@@ -1,7 +1,6 @@
 ## Description
    
- This process will review all elements in selected dimensions (you can specify a single dimension,  
- multiple dimensions or wildcards to match dimensions) and hierarchies and will generate a `csv`  file listing all elements with unusual characters.  
+ This process will review all elements in selected dimensions (you can specify a single dimension,  multiple dimensions or wildcards to match dimensions) and hierarchies and will generate a `csv`  file listing all elements with unusual characters.  
  Control dimensions are ignored.  
      
 **Note:**     
@@ -21,4 +20,8 @@
   |`pFirst`|Numeric|`1`|Optional: 0 = Ignore 1st character requirements, 1 = Validate 1st character more stringently than other characters (e.g. for MDX no "+" as 1st character)|
   |`pDelim`|String|`&`|Optional: Delimiter for dimension list (If blank or not passed then "&" will be used as default list delimiter)|
   ## Full Process Dependencies
-Process doesn't call any dependencies.  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |[`}bedrock.hier.elements.validate`](}bedrock.hier.elements.validate)|Y|N|
+  
