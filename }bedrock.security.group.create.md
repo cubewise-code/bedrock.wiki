@@ -14,12 +14,8 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pGroup`|String||Required: Groups separated by delimiter|
-  |`pDelim`|String|`&`|Optional: Delimiter character (Defaults to & if left blank)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pGroup`|String||REQUIRED: Groups separated by delimiter|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter character (Defaults to & if left blank)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.security.group.create`](}bedrock.security.group.create)|Y|N|
-  
+Process doesn't call any dependencies.  

@@ -12,13 +12,12 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pSrcDir`|String|`.`|Required: Source Directory to Backup|
-  |`pTgtDir`|String||Required: Destination Directory for Backup|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pSrcDir`|String|`.`|REQUIRED: Source Directory to Backup|
+  |`pTgtDir`|String||REQUIRED: Destination Directory for Backup|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.server.dir.backup`](}bedrock.server.dir.backup)|Y|N|
   |[`}bedrock.server.savedataall`](}bedrock.server.savedataall)|Y|N|
   

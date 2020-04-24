@@ -5,7 +5,8 @@
 **Use Case:**     
  A description of the use cast for this process does here.  
      
-**Note:**     
+**Note:**  
+    
  * List any notes for users to be aware of here.  
 ## Process Parameters
   
@@ -17,7 +18,7 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
   |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
   |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|

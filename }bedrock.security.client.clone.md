@@ -15,15 +15,14 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pSrcClient`|String||Required: Source Client|
-  |`pTgtClient`|String||Required: List of Target Clients Separated by Delimiter|
-  |`pMode`|String|`REPLACE`|Optional: Mode REPLACE or ADD (default = REPLACE)|
-  |`pDelim`|String|`&`|Optional: Delimiter (Use for a list of target users. Defaults to & if blank.)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pSrcClient`|String||REQUIRED: Source Client|
+  |`pTgtClient`|String||REQUIRED: List of Target Clients Separated by Delimiter|
+  |`pMode`|String|`REPLACE`|OPTIONAL: Mode REPLACE or ADD (default = REPLACE)|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter (Use for a list of target users. Defaults to & if blank.)|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.security.client.clone`](}bedrock.security.client.clone)|Y|N|
   |[`}bedrock.security.client.create`](}bedrock.security.client.create)|Y|N|
   

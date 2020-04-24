@@ -1,7 +1,8 @@
 ## Description
    
  This process will Export a subset in a Hierarchy of a Dimension to a file. Custom record delimiter  (specified by a character or its ASCII code) can be used.  
- __Format of the file:__  - 1st line: File metadata contains summary information about the dimension, hierarchy, subset    name, number of elements and date/time when file was generated.  
+ __Format of the file:__  
+ - 1st line: File metadata contains summary information about the dimension, hierarchy, subset    name, number of elements and date/time when file was generated.  
  - 2nd line and forth: Elements export data.  
      
 **Note:**     
@@ -12,18 +13,14 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: Dimension name|
-  |`pHier`|String||Optional: Hierarchy name (default if blank = same named hierarchy)|
-  |`pSub`|String||Required: Subset name|
-  |`pTgtDir`|String||Required: Target Directory Path|
-  |`pTgtFile`|String||Optional: Target File Name (Default Extension .csv)|
-  |`pTitleRecord`|Numeric|`1`|Optional: Boolean: 1 = Yes include header row|
-  |`pDelim`|String|`,`|Optional: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Accepts empty quote, exactly 3 digits = ASCII code)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: Dimension name|
+  |`pHier`|String||OPTIONAL: Hierarchy name (default if blank = same named hierarchy)|
+  |`pSub`|String||REQUIRED: Subset name|
+  |`pTgtDir`|String||REQUIRED: Target Directory Path|
+  |`pTgtFile`|String||OPTIONAL: Target File Name (Default Extension .csv)|
+  |`pTitleRecord`|Numeric|`1`|OPTIONAL: Boolean: 1 = Yes include header row|
+  |`pDelim`|String|`,`|OPTIONAL: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
+  |`pQuote`|String|`"`|OPTIONAL: AsciiOutput quote character (Accepts empty quote, exactly 3 digits = ASCII code)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.hier.sub.exporttofile`](}bedrock.hier.sub.exporttofile)|Y|N|
-  
+Process doesn't call any dependencies.  

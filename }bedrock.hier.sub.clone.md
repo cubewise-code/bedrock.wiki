@@ -5,23 +5,20 @@
 **Note:**     
  Valid source dimension name (`pSrcDim`), source (`pSrcSub`) and target subset (`pTgtSub`) are  mandatory otherwise the process will abort.  
      
-**:warning:Caution:**  - Target hierarchy cannot be `Leaves`.  
+**:warning:Caution:**  
+ - Target hierarchy cannot be `Leaves`.  
  - If the target dimension Hierarchy exists then it will be overwritten.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pSrcDim`|String||Required: Dimension where the subset exists|
-  |`pSrcHier`|String||Optional: Source Hierarchy (blank = same as source)|
-  |`pSrcSub`|String||Required: Source Subset|
-  |`pTgtDim`|String||Optional: Target dimension (blank = same as source)|
-  |`pTgtHier`|String||Optional: Target Hierarchy (blank = same as Target Dimension)|
-  |`pTgtSub`|String||Required: Target Subset|
-  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pSrcDim`|String||REQUIRED: Dimension where the subset exists|
+  |`pSrcHier`|String||OPTIONAL: Source Hierarchy (blank = same as source)|
+  |`pSrcSub`|String||REQUIRED: Source Subset|
+  |`pTgtDim`|String||OPTIONAL: Target dimension (blank = same as source)|
+  |`pTgtHier`|String||OPTIONAL: Target Hierarchy (blank = same as Target Dimension)|
+  |`pTgtSub`|String||REQUIRED: Target Subset|
+  |`pTemp`|Numeric|`1`|OPTIONAL: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.hier.sub.clone`](}bedrock.hier.sub.clone)|Y|N|
-  
+Process doesn't call any dependencies.  

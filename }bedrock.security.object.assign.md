@@ -20,16 +20,12 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pGroup`|String||Required: List of Groups Separated by Delimiter|
-  |`pObjectType`|String||Required: Type of Object to Assign Security To (Application/Cube/Dimension/Process/Chore)|
-  |`pObject`|String||Required: List of Objects Separated by Delimiter|
-  |`pSecurityLevel`|String||Required: Security Level (Read/Write/Admin/None)|
-  |`pSecurityRefresh`|String|`No`|Refresh Security? (Default = No)|
-  |`pDelim`|String|`&`|Optional: Delimiter|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pGroup`|String||REQUIRED: List of Groups Separated by Delimiter|
+  |`pObjectType`|String||REQUIRED: Type of Object to Assign Security To (Application/Cube/Dimension/Process/Chore)|
+  |`pObject`|String||REQUIRED: List of Objects Separated by Delimiter|
+  |`pSecurityLevel`|String||REQUIRED: Security Level (Read/Write/Admin/None)|
+  |`pSecurityRefresh`|String|`No`|OPTIONAL: Refresh Security? (Default = No)|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter (default value if blank = '&')|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.security.object.assign`](}bedrock.security.object.assign)|Y|N|
-  
+Process doesn't call any dependencies.  

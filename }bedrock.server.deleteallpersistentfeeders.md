@@ -12,11 +12,7 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pRun`|String|`Y`|Optional: Do you want to delete Persistent Feeders? (Y or N)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pRun`|String|`Y`|OPTIONAL: Do you want to delete Persistent Feeders? (Y or N)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.server.deleteallpersistentfeeders`](}bedrock.server.deleteallpersistentfeeders)|Y|N|
-  
+Process doesn't call any dependencies.  

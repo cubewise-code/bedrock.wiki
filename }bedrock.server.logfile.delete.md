@@ -11,16 +11,15 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pTgtDir`|String||Optional: Log file directory. (Blank = from TM1 configuration file)|
-  |`pLogDays`|Numeric|`7`|Required: The number of days to retain log Files|
-  |`pErrorDays`|Numeric|`21`|Required: The number of day to retain TM1 Error Logs|
-  |`pBedrockDays`|Numeric|`7`|Required: The number of days to retain Bedrock Debug Files|
-  |`pCSVDays`|Numeric|`7`|Required: The number of days to retain CSV files|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pTgtDir`|String||OPTIONAL: Log file directory. (Blank = from TM1 configuration file)|
+  |`pLogDays`|Numeric|`7`|REQUIRED: The number of days to retain log Files|
+  |`pErrorDays`|Numeric|`21`|REQUIRED: The number of day to retain TM1 Error Logs|
+  |`pBedrockDays`|Numeric|`7`|REQUIRED: The number of days to retain Bedrock Debug Files|
+  |`pCSVDays`|Numeric|`7`|REQUIRED: The number of days to retain CSV files|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.server.logfile.delete`](}bedrock.server.logfile.delete)|Y|N|
   |[`}bedrock.server.savedataall`](}bedrock.server.savedataall)|Y|N|
   

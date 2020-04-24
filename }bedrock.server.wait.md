@@ -5,11 +5,7 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pWaitSec`|Numeric|`0`|Required: Wait time in seconds|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pWaitSec`|Numeric|`0`|REQUIRED: Wait time in seconds|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.server.wait`](}bedrock.server.wait)|Y|N|
-  
+Process doesn't call any dependencies.  

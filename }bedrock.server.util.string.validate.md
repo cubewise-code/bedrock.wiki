@@ -2,7 +2,8 @@
    
  This process will validate a string `pInputString` based on rules in `pChanges` and change or  eliminate characters to create a global variable sOutputString that can be used in the source TI.  
      
-**Note:**     
+**Note:**  
+    
  - `pInputString`: This is the input string that needs to be validated based on file system    limitations or undesirable 1st characters.  
  - `pUndesirableFileSystem`: These are characters considered undesirable (even forbidden) in    object/element names due to file system limitations of the operation system.  
  - `pUndesirable1st`: These are characters considered undesirable as 1st characters in object/element    names due to TM1 limitations.  
@@ -15,18 +16,14 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`1`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pInputString`|String||Required: Element name to validate and update if necessary|
-  |`pUndesirableFileSystem`|String|`/\|\>"<:?*`|Optional: Undesirable characters for file system (e.g. /\|\>"<:?* )|
-  |`pUndesirable1st`|String|`'+-[]@!{}%`|Optional: Undesirable 1st characters (e.g. '+-[]@!{}% )|
-  |`pChanges`|String|`\,B Slash&/,F Slash&\|, &-,Minus&+,Plus&>,greater than&<,less than`|Optional: String showing what to change. Replaces with pReplaceIfNotFound if blank.|
-  |`pReplaceIfNotFound`|String|`_`|Optional: Replace ndesirable character with this if not specified in pChanges above (blank will delete)|
-  |`pDelim`|String|`&`|Required: Delimiter between definitions|
-  |`pSeperator`|String|`,`|Required: Seperator between current & desired|
-  |`pMode`|Numeric|`3`|Required: 1=Validate for File System only, 2=Validate for 1st only, 3=Validate Fully|
+  |`pLogOutput`|Numeric|`1`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pInputString`|String||REQUIRED: Element name to validate and update if necessary|
+  |`pUndesirableFileSystem`|String|`/\|\>"<:?*`|OPTIONAL: Undesirable characters for file system (e.g. /\|\>"<:?* )|
+  |`pUndesirable1st`|String|`'+-[]@!{}%`|OPTIONAL: Undesirable 1st characters (e.g. '+-[]@!{}% )|
+  |`pChanges`|String|`\,B Slash&/,F Slash&\|, &-,Minus&+,Plus&>,greater than&<,less than`|OPTIONAL: String showing what to change. Replaces with pReplaceIfNotFound if blank.|
+  |`pReplaceIfNotFound`|String|`_`|OPTIONAL: Replace ndesirable character with this if not specified in pChanges above (blank will delete)|
+  |`pDelim`|String|`&`|REQUIRED: Delimiter between definitions|
+  |`pSeperator`|String|`,`|REQUIRED: Seperator between current & desired|
+  |`pMode`|Numeric|`3`|REQUIRED: 1=Validate for File System only, 2=Validate for 1st only, 3=Validate Fully|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.server.util.string.validate`](}bedrock.server.util.string.validate)|Y|N|
-  
+Process doesn't call any dependencies.  

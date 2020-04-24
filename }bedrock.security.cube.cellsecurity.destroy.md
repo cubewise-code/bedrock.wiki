@@ -13,12 +13,8 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: List of Cubes (Separated by Delimiter, Accepts Wild card)|
-  |`pDelim`|String|`&`|Optional: Delimiter (Defaults to & if left blank.)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: List of Cubes (Separated by Delimiter, Accepts Wild card)|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter (Defaults to & if left blank.)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.security.cube.cellsecurity.destroy`](}bedrock.security.cube.cellsecurity.destroy)|Y|N|
-  
+Process doesn't call any dependencies.  

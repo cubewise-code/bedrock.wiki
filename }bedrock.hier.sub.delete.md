@@ -2,7 +2,8 @@
    
  This process deletes public subsets from selected dimension and hierarchies. Dimensions, hierarchies  and subsets can be specified as a delimited list. Wildcards are accepted as `*` and `?` characters.  
      
-**Note:**     
+**Note:**  
+    
  - `pDim`: To specify which dimensions to delete subsets from use the `pDim` parameter.  
    - To delete subsets from a single dimension only just specify that dimension name e.g. `Product`.  
    - To delete subsets from multiple dimensions specify each dimension name separated by a delimiter      e.g. `Product & Customer & Account`.  
@@ -38,15 +39,11 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Optional: Dimension name (if * then ALL dimensions )|
-  |`pHier`|String||Optional: Hierarchy name (if * then ALL hierarchies for the specified dimensions)|
-  |`pSub`|String|`}Bedrock*`|Required: Filter on subsets (delimiter separated list of subset names, accepts wildcards)|
-  |`pDelim`|String|`&`|Optional: Delimiter character for subset list (required if pSub parameter is used)|
-  |`pMode`|Numeric|`0`|Optional: <=1 destroy subset, 2 delete all elements|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||OPTIONAL: Dimension name (if * then ALL dimensions )|
+  |`pHier`|String||OPTIONAL: Hierarchy name (if * then ALL hierarchies for the specified dimensions)|
+  |`pSub`|String|`}Bedrock*`|REQUIRED: Filter on subsets (delimiter separated list of subset names, accepts wildcards)|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter character for subset list (required if pSub parameter is used)|
+  |`pMode`|Numeric|`0`|OPTIONAL: <=1 destroy subset, 2 delete all elements|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.hier.sub.delete`](}bedrock.hier.sub.delete)|Y|N|
-  
+Process doesn't call any dependencies.  
