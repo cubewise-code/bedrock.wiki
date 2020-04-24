@@ -15,15 +15,14 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: dimension name|
-  |`pHier`|String||Optional: hierarchy name (if blank then same named hierarchy as dimension is assumed)|
-  |`pEle`|String||Optional: filter on elements (element list separated by delimiter, accepts wildcards (if * then all the consolidation elements get deleted))|
-  |`pDelim`|String|`&`|Optional: delimiter character for element list (default to '&' if blank)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: Dimension name|
+  |`pHier`|String||OPTIONAL: Hierarchy name (if blank then same named hierarchy as dimension is assumed)|
+  |`pEle`|String||OPTIONAL: Filter on elements (element list separated by delimiter, accepts wildcards (if * then all the consolidation elements get deleted))|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter character for element list (default to '&' if blank)|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.hier.consol.delete`](}bedrock.hier.consol.delete)|Y|N|
   |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   

@@ -19,23 +19,23 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: Cube Name|
-  |`pView`|String||Required: Name of the View|
-  |`pFilter`|String||Optional: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations|
-  |`pSuppressZero`|Numeric|`1`|Required: Suppress Zero Data (Skip = 1)|
-  |`pSuppressConsol`|Numeric|`1`|Required: Suppress Consolidations (Skip = 1)|
-  |`pSuppressRules`|Numeric|`1`|Required: Suppress Rules (Skip = 1)|
-  |`pDimDelim`|String|`&`|Required: Delimiter for start of Dimension/Element set|
-  |`pEleStartDelim`|String|`¦`|Required: Delimiter for start of element list|
-  |`pEleDelim`|String|`+`|Required: Delimiter between elements|
-  |`pTemp`|Numeric|`1`|Optional: Make View Temporary (1=Temporary)|
-  |`pSubN`|Numeric|`0`|Optional: Create N level subset for all dims not mentioned in pFilter|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: Cube Name|
+  |`pView`|String||REQUIRED: Name of the View|
+  |`pFilter`|String||OPTIONAL: Filter: Year¦ 2006 + 2007 & Scenario¦ Actual + Budget & Organization¦ North America Operations|
+  |`pSuppressZero`|Numeric|`1`|REQUIRED: Suppress Zero Data (Skip = 1)|
+  |`pSuppressConsol`|Numeric|`1`|REQUIRED: Suppress Consolidations (Skip = 1)|
+  |`pSuppressRules`|Numeric|`1`|REQUIRED: Suppress Rules (Skip = 1)|
+  |`pSuppressConsolStrings`|Numeric|`0`|REQUIRED: Suppress Strings on Consolidations (Skip = 1) (Default = 0)|
+  |`pDimDelim`|String|`&`|REQUIRED: Delimiter for start of Dimension/Element set|
+  |`pEleStartDelim`|String|`¦`|REQUIRED: Delimiter for start of element list|
+  |`pEleDelim`|String|`+`|REQUIRED: Delimiter between elements|
+  |`pTemp`|Numeric|`1`|OPTIONAL: Make View Temporary (1=Temporary)|
+  |`pSubN`|Numeric|`0`|OPTIONAL: Create N level subset for all dims not mentioned in pFilter|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
   |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
   |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|

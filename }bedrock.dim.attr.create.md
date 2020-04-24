@@ -13,15 +13,11 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: dimension name, parameter accepts delimited list and wildcards|
-  |`pAttr`|String||Required: attribute name, parameter accepts delimited list (separate with delimiter for multiple item e.g. Type&Active )|
-  |`pPrevAttr`|String||Optional: insert position (previous attribute) (Defaults to blank)|
-  |`pAttrType`|String||Optional: attribute type (e.g. A, S or N. If blank then assumed to be type=string)|
-  |`pDelim`|String|`&`|Optional: delimiter character for attribute list. (Defaults to & if blank)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: dimension name, parameter accepts delimited list and wildcards|
+  |`pAttr`|String||REQUIRED: attribute name, parameter accepts delimited list (separate with delimiter for multiple item e.g. Type&Active )|
+  |`pPrevAttr`|String||OPTIONAL: insert position (previous attribute) (Defaults to blank)|
+  |`pAttrType`|String||OPTIONAL: attribute type (e.g. A, S or N. If blank then assumed to be type=string)|
+  |`pDelim`|String|`&`|OPTIONAL: delimiter character for attribute list. (Defaults to & if blank)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.dim.attr.create`](}bedrock.dim.attr.create)|Y|N|
-  
+Process doesn't call any dependencies.  

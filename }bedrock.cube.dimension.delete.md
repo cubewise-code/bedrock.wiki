@@ -14,26 +14,26 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Required: Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: Cube|
-  |`pDim`|String||Required: Dimension to be deleted|
-  |`pIncludeData`|Numeric|`1`|Required: If 1 then data is kept (copied through clone cube)|
-  |`pIncludeRules`|Numeric|`2`|Required: Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
-  |`pCtrlObj`|Numeric|`0`|Required: Allow overwrite control cubes|
-  |`pTemp`|Numeric|`1`|Required: Delete the clone cube (1 = delete, 0 = not delete)|
+  |`pLogOutput`|Numeric|`0`|REQUIRED: Optional: write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: Cube|
+  |`pDim`|String||REQUIRED: Dimension to be deleted|
+  |`pIncludeData`|Numeric|`1`|REQUIRED: If 1 then data is kept (copied through clone cube)|
+  |`pIncludeRules`|Numeric|`2`|REQUIRED: Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
+  |`pCtrlObj`|Numeric|`0`|REQUIRED: Allow overwrite control cubes|
+  |`pTemp`|Numeric|`1`|REQUIRED: Delete the clone cube (1 = delete, 0 = not delete)|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.cube.dimension.delete`](}bedrock.cube.dimension.delete)|Y|N|
   |[`}bedrock.cube.rule.manage`](}bedrock.cube.rule.manage)|Y|N|
   |[`}bedrock.cube.clone`](}bedrock.cube.clone)|Y|N|
   |[`}bedrock.cube.create`](}bedrock.cube.create)|Y|N|
-  |[`}bedrock.cube.data.copy.intercube`](}bedrock.cube.data.copy.intercube)|Y|Y|
+  |[`}bedrock.cube.data.copy.intercube`](}bedrock.cube.data.copy.intercube)|Y|N|
   |[`}bedrock.cube.delete`](}bedrock.cube.delete)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
+  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|Y|N|
   |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
-  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   

@@ -13,16 +13,12 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: dimension name|
-  |`pSrcDir`|String||Required: Source Directory|
-  |`pSrcFile`|String||Required: Source File Name|
-  |`pTitleRows`|Numeric|`1`|Oprional: Number of Title Rows to Skip (default = 1)|
-  |`pDelim`|String|`,`|Optional: File Delimiter Character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`"`|Optional: Quote Character (Accepts empty quote, exactly 3 digits = ASCII code)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: dimension name|
+  |`pSrcDir`|String||REQUIRED: Source Directory|
+  |`pSrcFile`|String||REQUIRED: Source File Name|
+  |`pTitleRows`|Numeric|`1`|OPTIONAL: Number of Title Rows to Skip (default = 1)|
+  |`pDelim`|String|`,`|OPTIONAL: File Delimiter Character (Default=comma, exactly 3 digits = ASCII code)|
+  |`pQuote`|String|`"`|OPTIONAL: Quote Character (Accepts empty quote, exactly 3 digits = ASCII code)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.dim.attr.importfromfile`](}bedrock.dim.attr.importfromfile)|Y|N|
-  
+Process doesn't call any dependencies.  

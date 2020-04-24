@@ -6,19 +6,16 @@
  1. During active agile development to remove dimensions due to renaming, change of requirements, etc.  
  2. Clean up unused dimensions prior to system Go Live.  
      
-**Note:**     
+**Note:**  
+    
  * A valid dimension name `pDim` or list thereof is mandatory otherwise the process will abort.  
  * Attribute dimensions are deliberately excluded because these are automatically cleaned up by removing the base dimension.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: Dimension (Delimited list & wildcards (*) acceptable)|
-  |`pDelim`|String|`&`|Required: delimiter character for attribute list. (default value if blank = '&')|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: Dimension (Delimited list & wildcards (*) acceptable)|
+  |`pDelim`|String|`&`|REQUIRED: delimiter character for attribute list. (default value if blank = '&')|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.dim.delete`](}bedrock.dim.delete)|Y|N|
-  
+Process doesn't call any dependencies.  

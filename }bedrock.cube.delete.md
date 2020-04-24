@@ -13,13 +13,9 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: List of Cubes to Delete (Separated by Delimiter, Accepts Wild card)|
-  |`pDelim`|String|`&`|Optional: Delimiter|
-  |`pCtrlObj`|Numeric|`0`|Optional: to Delete control cube 1= Delete control objects, 0 = Not to delete control objects, Default value 0|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: List of Cubes to Delete (Separated by Delimiter, Accepts Wild card)|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter|
+  |`pCtrlObj`|Numeric|`0`|OPTIONAL: To Delete control cube 1=Delete control objects, 0=Do not delete control objects, Default value 0|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.cube.delete`](}bedrock.cube.delete)|Y|N|
-  
+Process doesn't call any dependencies.  

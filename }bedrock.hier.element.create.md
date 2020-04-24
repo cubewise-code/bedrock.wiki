@@ -10,16 +10,12 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: dimension name, accepts wildcards (if = *, then all the dimensions)|
-  |`pHier`|String||Optional: hierarchy (default value same named hierarchy as dimension), accepts wildcards (if = *, then all hierarchies)|
-  |`pEle`|String||Required: element name, accepts delimited list|
-  |`pEleType`|String||Optional: element type N S C (default value N)|
-  |`pInsertionPoint`|String||Optional: insertion point (default value blank)|
-  |`pDelim`|String|`&`|Optional: delimiter character for element list. (default value if blank = '&')|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: dimension name, accepts wildcards (if = *, then all the dimensions)|
+  |`pHier`|String||OPTIONAL: hierarchy (default value same named hierarchy as dimension), accepts wildcards (if = *, then all hierarchies)|
+  |`pEle`|String||REQUIRED: element name, accepts delimited list|
+  |`pEleType`|String||OPTIONAL: element type N S C (default value N)|
+  |`pInsertionPoint`|String||OPTIONAL: insertion point (default value blank)|
+  |`pDelim`|String|`&`|OPTIONAL: delimiter character for element list. (default value if blank = '&')|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.hier.element.create`](}bedrock.hier.element.create)|Y|N|
-  
+Process doesn't call any dependencies.  

@@ -23,23 +23,23 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: Cube Name (wildcard * and/or cube1&cube2 list)|
-  |`pView`|String||Optional: View name to be cleared (uses pFilter if pView not specified else clears entire cube)|
-  |`pFilter`|String||Optional but ignored if view is specified: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations|
-  |`pFilterParallel`|String||Optional: Parallelization Filter: Month:Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
-  |`pParallelThreads`|Numeric|`0`|Optional: Ignored if pFilterParallel is empty. Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
-  |`pDimDelim`|String|`&`|Required: Delimiter for Cubes or Dimensions|
-  |`pEleStartDelim`|String|`¦`|Required: Delimiter for start of element list|
-  |`pEleDelim`|String|`+`|Required: Delimiter between elements|
-  |`pCubeLogging`|Numeric|`0`|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
-  |`pTemp`|Numeric|`1`|Optional: Make Views and subsets Temporary (1=Temporary)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: Cube Name (wildcard * and/or cube1 & cube2 list)|
+  |`pView`|String||OPTIONAL: View name to be cleared (uses pFilter if pView not specified else clears entire cube)|
+  |`pFilter`|String||Optional but ignored if view is specified: Year¦ 2006 + 2007 & Scenario¦ Actual + Budget & Organization¦ North America Operations|
+  |`pFilterParallel`|String||OPTIONAL: Parallelization Filter: Month:Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
+  |`pParallelThreads`|Numeric|`0`|OPTIONAL: Ignored if pFilterParallel is empty. Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
+  |`pDimDelim`|String|`&`|OPTIONAL: Delimiter for start of Dimension/Element set  (default value if blank = '&')|
+  |`pEleStartDelim`|String|`¦`|OPTIONAL: Delimiter for start of element list  (default value if blank = '¦')|
+  |`pEleDelim`|String|`+`|OPTIONAL: Delimiter between elements (default value if blank = '+')|
+  |`pCubeLogging`|Numeric|`0`|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions, 2 = Ignore Cube Logging - No Action Taken)|
+  |`pTemp`|Numeric|`1`|OPTIONAL: Make Views and subsets Temporary (1=Temporary)|
   |`pSandbox`|String||OPTIONAL: To use sandbox not base data enter the sandbox name (invalid name will result in process error)|
+  |`pSubN`|Numeric|`0`|OPTIONAL: Create N level subset for all dims not mentioned in pFilter|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
   |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
   |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|

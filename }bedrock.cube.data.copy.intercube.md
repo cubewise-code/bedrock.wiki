@@ -6,7 +6,8 @@
  1. This process could be used to populate a Reporting cube.  
  2. The process could be used to archive data from one cube to another one for any use.  
      
-**Note:**     
+**Note:**  
+    
  * The target cube may have a different number of dimensions as the source cube.  
  * Where the target and source cubes share the same dimensions, the process will match the dimensions even if their position in the cube is different.  
  * An input element must be specified for each dimension which is in the target but not in the source using the parameter `pMappingToNewDims`.  
@@ -34,13 +35,13 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: write parameters and action summary to server message log (Boolean True = 1)|
   |`pSrcCube`|String||REQUIRED: Cube data is being copied from|
-  |`pFilter`|String||OPTIONAL: Filter on source cube in format Year: 2006 + 2007 & Scenario: Actual + Budget. Blank for whole cube|
-  |`pFilterParallel`|String||OPTIONAL: Parallelization Filter: Month:Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
+  |`pFilter`|String||OPTIONAL: Filter on source cube in format Year¦ 2006 + 2007 & Scenario¦ Actual + Budget. Blank for whole cube|
+  |`pFilterParallel`|String||OPTIONAL: Parallelization Filter: Month¦Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
   |`pParallelThreads`|Numeric|`0`|Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
   |`pTgtCube`|String||REQUIRED: Name of cube to copy the values to|
-  |`pMappingToNewDims`|String||REQUIRED IF TARGET HAS DIMS NOT IN SOURCE: DimX:InputElementForDimX & DimY:InputElementForDimY (specify an N level element for each new dim)|
+  |`pMappingToNewDims`|String||REQUIRED IF TARGET HAS DIMS NOT IN SOURCE: DimX¦InputElementForDimX & DimY¦InputElementForDimY (specify an N level element for each new dim)|
   |`pSuppressConsol`|Numeric|`1`|OPTIONAL: Suppress Consolidations (Skip = 1) Only use 0 for strings|
   |`pSuppressRules`|Numeric|`1`|OPTIONAL: Suppress Rules (Skip = 1)|
   |`pZeroTarget`|Numeric|`1`|OPTIONAL: Zero out Target Element PRIOR to Copy? (Boolean 1=True) Clears combination of pFilter and pMappingToNewDims|
@@ -50,16 +51,18 @@
   |`pEleStartDelim`|String|`¦`|OPTIONAL: Delimiter for start of element list|
   |`pEleDelim`|String|`+`|OPTIONAL: Delimiter between elements|
   |`pTemp`|Numeric|`1`|OPTIONAL: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
-  |`pCubeLogging`|Numeric|`0`|OPTIONAL: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
+  |`pCubeLogging`|Numeric|`0`|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions, 2 = Ignore Cube Logging - No Action Taken)|
   |`pSandbox`|String||OPTIONAL: To use sandbox not base data enter the sandbox name (invalid name will result in process error)|
+  |`pFile`|Numeric|`0`|OPTIONAL: Copy via file export and import. Reduces locks (0 = no, 1= use file and delete it 2= use file and retain it)|
+  |`pSubN`|Numeric|`0`|OPTIONAL: Create N level subset for all dims not mentioned in pFilter|
   |`pThreadMode`|Numeric|`0`|DO NOT USE: Internal parameter only, please don't use|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.cube.data.copy.intercube`](}bedrock.cube.data.copy.intercube)|Y|Y|
   |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|N|
+  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|Y|N|
   |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
   |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|

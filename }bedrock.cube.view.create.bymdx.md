@@ -14,14 +14,10 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: Cube Name|
-  |`pView`|String||Required: View Name|
-  |`pMDXExpr`|String||Required: Valid MDX Expression|
-  |`pTemp`|Numeric|`1`|Optional: Make View Temporary (1=Temporary)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: Cube Name|
+  |`pView`|String||REQUIRED: View Name|
+  |`pMDXExpr`|String||REQUIRED: Valid MDX Expression|
+  |`pTemp`|Numeric|`1`|OPTIONAL: Make View Temporary (1=Temporary)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.cube.view.create.bymdx`](}bedrock.cube.view.create.bymdx)|Y|N|
-  
+Process doesn't call any dependencies.  

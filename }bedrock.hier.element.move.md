@@ -11,16 +11,12 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: Dimension Name|
-  |`pHier`|String||Optional: Hierarchy Name|
-  |`pEle`|String||Required: Element Name|
-  |`pTgtConsol`|String||Required: Target Consolidation|
-  |`pMode`|String|`Add`|Required: Add or Remove Element from Hierarchy|
-  |`pWeight`|Numeric|`1`|Optional: Element Weight (for Add only)|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: Dimension Name|
+  |`pHier`|String||OPTIONAL: Hierarchy Name|
+  |`pEle`|String||REQUIRED: Element Name|
+  |`pTgtConsol`|String||REQUIRED: Target Consolidation|
+  |`pMode`|String|`Add`|REQUIRED: Add or Remove Element from Hierarchy|
+  |`pWeight`|Numeric|`1`|OPTIONAL: Element Weight (for Add only)|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.hier.element.move`](}bedrock.hier.element.move)|Y|N|
-  
+Process doesn't call any dependencies.  

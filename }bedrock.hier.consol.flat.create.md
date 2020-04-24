@@ -17,16 +17,15 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: Dimension|
-  |`pHier`|String||Optional: Hierarchy (will default to dimension name if blank)|
-  |`pSrcConsol`|String||Optional: Source consolidated element name|
-  |`pTgtConsol`|String||Required: Target consolidated element name|
-  |`pWeight`|Numeric|`1`|Optional: Component Weight|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||REQUIRED: Dimension|
+  |`pHier`|String||OPTIONAL: Hierarchy (will default to dimension name if blank)|
+  |`pSrcConsol`|String||OPTIONAL: Source consolidated element name|
+  |`pTgtConsol`|String||REQUIRED: Target consolidated element name|
+  |`pWeight`|Numeric|`1`|OPTIONAL: Component Weight|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.hier.consol.flat.create`](}bedrock.hier.consol.flat.create)|Y|N|
   |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
   

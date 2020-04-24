@@ -14,15 +14,15 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: Cube Name to Load/Unload rule (Separated by Delimiter, Accepts Wild card)|
-  |`pMode`|String||Required: Load/Unload the cube rule (=Load, the file name should be available in the data directory with the required file name Suffix)|
-  |`pFileName`|String||Optional: Full file name for storing the rule (if empty = cube name.txt)|
-  |`pDelim`|String|`&`|Optional: Delimiter  (default value if blank = '&')|
-  |`pPath`|String||Optional: Saves the file and the backup of the existing rule in this location. If Null, backup will be saved in Data Directory. Default value Null|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: Cube Name to Load/Unload rule (Separated by Delimiter, Accepts Wild card)|
+  |`pMode`|String||REQUIRED: Load/Unload the cube rule (=Load, the file name should be available in the data directory with the required file name Suffix)|
+  |`pFileName`|String||OPTIONAL: Full file name for storing the rule (if empty = cube name.txt)|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter  (default value if blank = '&')|
+  |`pPath`|String||OPTIONAL: Saves the file and the backup of the existing rule in this location. If Null, backup will be saved in Data Directory. Default value Null|
   ## Full Process Dependencies
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |[`}bedrock.cube.rule.manage`](}bedrock.cube.rule.manage)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   

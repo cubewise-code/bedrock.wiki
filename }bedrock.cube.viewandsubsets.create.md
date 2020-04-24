@@ -13,20 +13,16 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`1`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: List of Cubes (Separated by Delimiter, Accepts Wild card)|
-  |`pView`|String||Optional: View (will default to pSubset if left blank)|
-  |`pSub`|String||Optional: Subset (will default to pView if left blank)|
-  |`pDim`|String|`*`|Required: Dimension(s) to create empty processing subsets for (separated by delimiter), * = all|
-  |`pDelim`|String|`&`|Optional: List Delimiter (default value if blank = '&')|
-  |`pSuppressZero`|Numeric|`1`|Optional: Suppress Zeros (Boolean Yes = 1)|
-  |`pSuppressConsol`|Numeric|`1`|Optional: Suppress Calcs (Boolean Yes = 1)|
-  |`pSuppressRules`|Numeric|`1`|Optional: Suppress Rules (Boolean Yes = 1)|
-  |`pTemp`|Numeric|`1`|Optional: Make View Temporary (1=Temporary)|
-  |`pSubN`|Numeric|`0`|Optional: Create N level subset for all dims not mentioned in pDim|
+  |`pLogOutput`|Numeric|`1`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: List of Cubes (Separated by Delimiter, Accepts Wild card)|
+  |`pView`|String||OPTIONAL: View (will default to pSubset if left blank)|
+  |`pSub`|String||OPTIONAL: Subset (will default to pView if left blank)|
+  |`pDim`|String|`*`|REQUIRED: Dimension(s) to create empty processing subsets for (separated by delimiter), * = all|
+  |`pDelim`|String|`&`|OPTIONAL: List Delimiter (default value if blank = '&')|
+  |`pSuppressZero`|Numeric|`1`|OPTIONAL: Suppress Zeros (Boolean Yes = 1)|
+  |`pSuppressConsol`|Numeric|`1`|OPTIONAL: Suppress Calcs (Boolean Yes = 1)|
+  |`pSuppressRules`|Numeric|`1`|OPTIONAL: Suppress Rules (Boolean Yes = 1)|
+  |`pTemp`|Numeric|`1`|OPTIONAL: Make View Temporary (1=Temporary)|
+  |`pSubN`|Numeric|`0`|OPTIONAL: Create N level subset for all dims not mentioned in pDim|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.cube.viewandsubsets.create`](}bedrock.cube.viewandsubsets.create)|Y|N|
-  
+Process doesn't call any dependencies.  

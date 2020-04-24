@@ -12,12 +12,8 @@
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
-  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: Process feeders for this cube (Separated by Delimiter, Accepts Wild card)|
-  |`pDelim`|String|`&`|Optional: Delimiter|
+  |`pLogOutput`|Numeric|`0`|OPTIONAL: Write parameters and action summary to server message log (Boolean True = 1)|
+  |`pCube`|String||REQUIRED: Process feeders for this cube (Separated by Delimiter, Accepts Wild card)|
+  |`pDelim`|String|`&`|OPTIONAL: Delimiter (default value if blank = '&')|
   ## Full Process Dependencies
-  
-|Process|ExecuteProcess|RunProcess|
-  |---|:-:|:-:|
-  |[`}bedrock.cube.rule.processfeeders`](}bedrock.cube.rule.processfeeders)|Y|N|
-  
+Process doesn't call any dependencies.  
